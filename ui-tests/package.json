@@ -1,0 +1,17 @@
+{
+  "name": "calendar-ui-tests",
+  "version": "1.0.0",
+  "description": "Selenium functional tests for Web Calendar Application",
+  "main": "loginAndCreateEvent.test.js",
+  "type": "commonjs",
+  "scripts": {
+    "test:ui": "node loginAndCreateEvent.test.js"
+  },
+  "dependencies": {
+    "chromedriver": "^142.0.3",
+    "selenium-webdriver": "^4.38.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
