@@ -4,8 +4,10 @@ const eventSchema = new mongoose.Schema({
   userId: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true },
   title: { type: String, required: true },
   description: String,
-  date: { type: String, required: true }, // YYYY-MM-DD
+  date: { type: String, required: true },
   time: String,
+  startTime: String,
+  endTime: String,
   category: {
     type: String,
     default: 'особисте'
@@ -15,13 +17,10 @@ const eventSchema = new mongoose.Schema({
     enum: ['none', 'daily', 'weekly', 'monthly', 'yearly'],
     default: 'none'
   },
-
   excludeDates: {
     type: [String],
     default: []
   },
-  
-
   createdAt: { type: Date, default: Date.now }
 });
 
